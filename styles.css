@@ -363,13 +363,37 @@ section {
     width: 80%;
     height: 40%;
     object-fit: cover;
-    object-position: top;     
+    object-position: top;
     margin-bottom: 24px;
     filter: grayscale(30%) brightness(0.8);
     transition: filter 0.4s;
 }
 
+.other-projects {
+    margin-top: 3rem;
+    opacity: 0.75;
+}
 
+.other-projects-title {
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 1rem;
+}
+
+.other-projects-list {
+    list-style: none;
+    padding: 0;
+}
+
+.other-projects-list li {
+    padding: 0.5rem 0;
+    font-size: 0.9rem;
+}
+
+.other-projects-list a {
+    font-weight: 600;
+}
 
 .tell {
     font-family: 'Bebas Neue', sans-serif;
@@ -541,7 +565,7 @@ section {
     width: 100%;
     height: 220px;
     object-fit: cover;
-    object-position: top;     
+    object-position: top;
     margin-bottom: 24px;
     filter: grayscale(30%) brightness(0.8);
     transition: filter 0.4s;
@@ -574,9 +598,9 @@ section {
     text-transform: uppercase;
     border-bottom: 1px solid transparent;
     transition: border-color 0.3s;
-    cursor: pointer; 
-    position: relative; 
-    z-index: 10; 
+    cursor: pointer;
+    position: relative;
+    z-index: 10;
 }
 
 .project-link:hover {
@@ -649,6 +673,63 @@ section {
 
 .skill-bar.animate {
     transform: scaleX(1);
+}
+
+.certs {
+    margin-top: 3.5rem;
+    grid-column: 1 / -1;
+}
+
+.certs-list {
+    list-style: none;
+    padding: 0;
+    margin: 1.2rem 0 0 0;
+}
+
+.certs-list li {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    padding: 0.65rem 0;
+    border-bottom: 1px solid rgba(80, 80, 80, 0.096);
+    font-size: 0.9rem;
+}
+
+.cert-badge {
+    flex-shrink: 0;
+    font-size: 0.68rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    padding: 0.22rem 0.6rem;
+    border: 1px solid currentColor;
+    border-radius: 999px;
+    opacity: 0.65;
+}
+
+.cert-badge--progress {
+    color: #d4af37;
+    opacity: 1;
+    font-weight: 600;
+}
+
+.cert-name {
+    flex: 1;
+}
+
+.cert-year {
+    opacity: 0.5;
+    font-size: 0.82rem;
+}
+
+@media (max-width: 600px) {
+    .certs-list li {
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+
+    .cert-name {
+        flex-basis: 100%;
+    }
 }
 
 #contact {
@@ -823,7 +904,7 @@ footer p {
     }
 
     .exp-item {
-        grid-template-columns: 1fr;       
+        grid-template-columns: 1fr;
         gap: 12px;
         padding: 32px 0;
     }
