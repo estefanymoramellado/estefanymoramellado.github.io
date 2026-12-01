@@ -166,19 +166,29 @@
                     <span>&gt; ' OR 1=1; DROP TABLE servicios;--</span>
                     <span class="ok">✓ blocked · treated as literal text</span>
                 </div>
-                <div class="project-name">Chatbot RAG · Testing de Seguridad y Guardrails</div>
-                <p class="project-desc">Red teaming manual de un chatbot con IA: prompt injection, jailbreak por
-                    role-play, extracción del prompt y manipulación de precios, documentando qué vectores resistió y
-                    cuál requirió reforzar las reglas. Validé la protección contra inyección SQL con ataques reales,
-                    incluido un DROP TABLE, sobre consultas parametrizadas.</p>
+                <div class="project-name">Chatbot RAG · Testing de Seguridad y Evaluación de IA</div>
+                <p class="project-desc">Construí un chatbot RAG con guardrails y lo ataqué: red teaming manual
+                    (prompt injection, jailbreak, extracción del prompt, manipulación de precios) e inyección SQL con un
+                    DROP TABLE real sobre consultas parametrizadas. Automaticé el red teaming con 8 casos adversarios
+                    evaluados con LLM-as-a-Judge y descubrí que el juez local aprobaba una fuga real del prompt
+                    (falso negativo) que Gemini sí detectó. Complementé con DeepEval.</p>
                 <div class="exp-tags project-tags">
                     <span class="exp-tag">Python</span>
                     <span class="exp-tag">FastAPI</span>
                     <span class="exp-tag">PostgreSQL</span>
                     <span class="exp-tag">Ollama</span>
+                    <span class="exp-tag">Gemini</span>
+                    <span class="exp-tag">DeepEval</span>
                     <span class="exp-tag">OWASP Top 10</span>
                 </div>
-                <!-- TODO: agregar el link al repositorio cuando esté en GitHub -->
+                <div class="project-links">
+                    <a href="https://github.com/estefanymoramellado/chatbot-peluqueria" target="_blank"
+                        class="project-link">Chatbot →</a>
+                    <a href="https://github.com/estefanymoramellado/evaluador-chatbots" target="_blank"
+                        class="project-link">Red teaming →</a>
+                    <a href="https://github.com/estefanymoramellado/deepeval-chatbot" target="_blank"
+                        class="project-link">DeepEval →</a>
+                </div>
             </div>
 
             <div class="project-card reveal">
@@ -208,13 +218,13 @@
                 <img src="images/LLM.png" alt="LLM Quality Harness" class="project-img">
                 <div class="project-name">LLM Quality Harness</div>
                 <p class="project-desc">API REST que evalúa automáticamente la calidad de respuestas de modelos de
-                    lenguaje con LLM-as-a-Judge, detectando respuestas vacías o en idioma incorrecto. Complementada con
-                    DeepEval (Answer Relevancy con umbrales), observabilidad en Langfuse y CI en GitHub Actions.</p>
+                    lenguaje con LLM-as-a-Judge, detectando respuestas vacías, cortas o en idioma incorrecto.
+                    Observabilidad en Langfuse (latencia y tokens), 9 pruebas con pytest y CI en GitHub Actions.</p>
                 <div class="exp-tags project-tags">
                     <span class="exp-tag">Python</span>
                     <span class="exp-tag">FastAPI</span>
                     <span class="exp-tag">pytest</span>
-                    <span class="exp-tag">DeepEval</span>
+                    <span class="exp-tag">Langfuse</span>
                     <span class="exp-tag">GitHub Actions</span>
                 </div>
                 <a href="https://github.com/estefanymoramellado/llm-quality-harness" target="_blank"
@@ -263,13 +273,15 @@
                 <div class="project-num">04</div>
                 <img src="images/analyzer.png" alt="Analizador de texto" class="project-img">
                 <div class="project-name">Analizador de Texto + Suite E2E (Cypress)</div>
-                <p class="project-desc">Suite de más de 11 pruebas E2E en Cypress con patrón AAA: flujos de usuario,
+                <p class="project-desc">Suite de 17 pruebas E2E en Cypress con patrón AAA: flujos de usuario,
                     validación de métricas y mocking de API con cy.intercept para simular éxito, error 500 y caída de
-                    red sin depender del backend.</p>
+                    red sin depender del backend. Incluye pruebas generadas con un agente de IA y revisadas a mano, y
+                    CI en GitHub Actions.</p>
                 <div class="exp-tags project-tags">
                     <span class="exp-tag">JavaScript</span>
                     <span class="exp-tag">Cypress</span>
                     <span class="exp-tag">cy.intercept</span>
+                    <span class="exp-tag">GitHub Actions</span>
                 </div>
                 <div class="project-links">
                     <a href="https://github.com/estefanymoramellado/DEV015-text-analyzer" target="_blank"
@@ -299,15 +311,17 @@
             <div class="project-card reveal">
                 <div class="project-num">02</div>
                 <img src="images/fleet-manager-api.png" alt="Fleet Manager API" class="project-img">
-                <div class="project-name">Fleet Manager API</div>
-                <p class="project-desc">API RESTful en Python con arquitectura MVC, validaciones y pruebas unitarias
-                    con 90% de cobertura. Documentación completa de endpoints en Postman.</p>
+                <div class="project-name">Fleet Management API</div>
+                <p class="project-desc">API REST de una flota de taxis con Flask y PostgreSQL (más de 18.000
+                    trayectorias), rehecha en 2026 por historias de usuario. 13 pruebas en pytest (200, 400, 404,
+                    paginación y filtros) y pruebas de endpoint con Postman/Newman.</p>
                 <div class="exp-tags project-tags">
                     <span class="exp-tag">Python</span>
-                    <span class="exp-tag">Pruebas unitarias</span>
-                    <span class="exp-tag">Postman</span>
+                    <span class="exp-tag">Flask</span>
+                    <span class="exp-tag">pytest</span>
+                    <span class="exp-tag">Postman/Newman</span>
                 </div>
-                <a href="https://github.com/estefanymoramellado/DEV015-fleet-management-api" target="_blank"
+                <a href="https://github.com/estefanymoramellado/Fleet-management-api" target="_blank"
                     class="project-link">Ver código →</a>
             </div>
 
